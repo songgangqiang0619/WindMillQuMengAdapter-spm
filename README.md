@@ -1,1 +1,1 @@
-# WindMillQuMengAdapter-spm
+# WindMillQuMengAdapter
