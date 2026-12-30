@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": false,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/a6007ad5f09396590ce7ca8dedfcf339b7336a373f418a36172f23af202fa2d9/WindMillQuMengAdapter.xcframework.zip",
+    "filename": "WindMillQuMengAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "2255dabe7ef0ea61ee3fcc72a247406e5bd0e862d2c8f2579d059e611f86d4f0",
+      "Sources/QuMengAdapterSupport/Support.swift": "36fd573b777f011d65cd905d9e8b341b0404edea50c37f9a88351091b2b58dbb"
+    },
+    "product": "QuMengAdapter",
+    "repo": "WindMillQuMengAdapter",
+    "sha256": "a6007ad5f09396590ce7ca8dedfcf339b7336a373f418a36172f23af202fa2d9",
+    "tag": "5.12.2",
+    "url": "https://github.com/songgangqiang0619/WindMillQuMengAdapter.git"
+  },
+  "plan_sha256": "9695be3ed652d616a545a7060e43fd2dfa6b2097b184eff4d3b303b9510d0207",
+  "sdk_version": "5.12.1",
+  "source_commit": "0dbfdd1159ff67c3616dd6c72ae6413a581d7cad",
+  "status": "product"
+}
